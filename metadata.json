@@ -1,0 +1,6 @@
+{
+  "name": "PlantCare AI",
+  "description": "Intelligent plant disease detection, scientific disease reference library, and agricultural health monitoring platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
